@@ -1,6 +1,6 @@
 import { createElement, useEffect, useRef, useState } from 'react'
 
-export function BoardModel({ src, alt }: { src: string; alt: string }) {
+export function BoardModel({ src, alt, orientation }: { src: string; alt: string; orientation?: string }) {
   const viewer = useRef<HTMLElement>(null)
   const [status, setStatus] = useState<'loading' | 'ready' | 'error'>('loading')
 
@@ -26,6 +26,7 @@ export function BoardModel({ src, alt }: { src: string; alt: string }) {
         ref: viewer,
         src,
         alt,
+        orientation,
         'camera-controls': true,
         'disable-zoom': true,
         'disable-pan': true,
