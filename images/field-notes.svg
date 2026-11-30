@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="600" viewBox="0 0 750 600" role="img" aria-labelledby="field-notes-title" aria-describedby="field-notes-description">
+  <title id="field-notes-title">Field Notes: Supply voltage under a pulsed load</title>
+  <desc id="field-notes-description">A paused capture shows the 3.3 V supply dipping with each of two load pulses. The cursor marks the minimum of 3.18 V at 373 ms, a drop of 120 mV from idle.</desc>
+  <defs>
+    <radialGradient id="surround" cx=".44" cy=".32" r=".73">
+      <stop stop-color="#3a3c3d"/>
+      <stop offset=".62" stop-color="#242627"/>
+      <stop offset="1" stop-color="#151617"/>
+    </radialGradient>
+    <linearGradient id="frame" x2="0" y2="1">
+      <stop stop-color="#555859"/>
+      <stop offset=".42" stop-color="#3a3d3e"/>
+      <stop offset="1" stop-color="#282a2b"/>
+    </linearGradient>
+    <linearGradient id="chrome" x2="0" y2="1">
+      <stop stop-color="#353839"/>
+      <stop offset="1" stop-color="#2b2e2f"/>
+    </linearGradient>
+    <filter id="shadow" x="-.14" y="-.22" width="1.28" height="1.44">
+      <feGaussianBlur stdDeviation="19"/>
+    </filter>
+    <pattern id="subgrid" x="100" y="220" width="17.36" height="17" patternUnits="userSpaceOnUse">
+      <path d="M0 17V0h17.36" fill="none" stroke="#272a2b"/>
+    </pattern>
+  </defs>
+
+  <path d="M0 0h750v600H0z" fill="url(#surround)"/>
+  <rect x="48" y="100" width="654" height="437" rx="17" fill="#080909" opacity=".83" filter="url(#shadow)"/>
+  <rect x="42" y="76" width="666" height="448" rx="12" fill="#202223" stroke="url(#frame)" stroke-width="2"/>
+  <path d="M43 116V88q0-11 11-11h642q11 0 11 11v28z" fill="url(#chrome)"/>
+  <path d="M43 116.5h664M43 184.5h664M555.5 185v299M43 484.5h664" fill="none" stroke="#424546"/>
+
+  <g font-family="system-ui, sans-serif">
+    <g fill="none" stroke="#b4b7b7" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="60" y="89" width="16" height="15" rx="3"/>
+      <path d="M63 98h2l1.5-4 2.5 6 1.5-3H73"/>
+      <path d="M639 98h9m13-5h8v8h-8zm22 0 8 8m-8 0 8-8" opacity=".65"/>
+    </g>
+    <text x="86" y="101.5" font-size="13" font-weight="560" fill="#d8dad8">Field Notes</text>
+
+    <text x="60" y="145" font-size="21" font-weight="560" fill="#eeeae7">Rail transient</text>
+    <text x="60" y="168" font-size="13" fill="#a6aaaa">3.3 V supply · pulsed load</text>
+    <rect x="605" y="135" width="83" height="29" rx="5" fill="#2b2e2e" stroke="#484c4c"/>
+    <path d="M618 146v7m3-7v7" stroke="#c2c5c3" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="629" y="154" font-size="12" fill="#c7cac8">Paused</text>
+
+    <path d="M60 204h10" stroke="#e0e1dc" stroke-width="1.7" stroke-linecap="round"/>
+    <text x="78" y="208" font-size="12.5" fill="#dcddda">Supply rail</text>
+    <text x="534" y="208" text-anchor="end" font-size="11" fill="#929697">Voltage (V)</text>
+
+    <rect x="100" y="220" width="434" height="170" fill="#181a1b"/>
+    <rect x="100" y="220" width="434" height="170" fill="url(#subgrid)"/>
+    <path d="M100 220h434v170H100z
+      M100 254h434 M100 288h434 M100 322h434 M100 356h434
+      M186.8 220v170 M273.6 220v170 M360.4 220v170 M447.2 220v170"
+      fill="none" stroke="#36393a"/>
+
+    <text x="61" y="417" font-size="12" fill="#b4b8b7">Load</text>
+    <rect x="100" y="399" width="434" height="27" fill="#181a1b" stroke="#36393a"/>
+    <path d="M186.8 399v27 M273.6 399v27 M360.4 399v27 M447.2 399v27" stroke="#303334"/>
+    <path d="M100 419h102v-13h69v13h144v-13h69v13h50" fill="none" stroke="#9b9f9d" stroke-width="1.55" stroke-linejoin="round"/>
+
+    <path d="M100 270l8-1 6 2 7-1 9 1 8-2 6 1 5-2 8 1 6 2 8-1 9 1 7-2 6 2 6-1 4 2 2 11 2 44 3 38 2-9 4-35 4-16 3 7 4 13 3-4 5-19 4-8 4 7 3 3 4-10 5-6 5 4 3 1 5-7
+      L274 280l5-10 4-5 7 4 5 2 6-2 6 1 7-2 7 2 8-1 8 2 6-2 11 1 7-2 8 1 8-1 7 2 10-1 7 1 8-1 5 2 3 9 3 54L424 372l2-11 4-38 4-17 4 7 4 13 3-4 5-20 4-9 4 6 4 4 4-9 5-8 4 4 4 1
+      L485 279l5-10 4-3 7 5 5 1 6-2 7 1 8-2 7 1" fill="none" stroke="#e5e5e0" stroke-width="1.85" stroke-linejoin="round"/>
+    <g transform="translate(424)">
+      <path d="M0 220v206" fill="none" stroke="#a0a4a3" stroke-dasharray="3 4" opacity=".85"/>
+      <circle cy="372" r="3.5" fill="#202223" stroke="#e5e5e0" stroke-width="1.4"/>
+      <rect x="-37" y="230" width="74" height="20" rx="3" fill="#303333" stroke="#55595a"/>
+      <text y="244" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#e0e1de">373 ms</text>
+    </g>
+
+    <g font-family="monospace" font-size="10.5" fill="#a5aaa9">
+      <g text-anchor="end">
+        <text x="90" y="224">3.36</text>
+        <text x="90" y="258">3.32</text>
+        <text x="90" y="292">3.28</text>
+        <text x="90" y="326">3.24</text>
+        <text x="90" y="360">3.20</text>
+        <text x="90" y="394">3.16</text>
+      </g>
+      <g text-anchor="middle">
+        <text x="100" y="446">0</text>
+        <text x="186.8" y="446">100</text>
+        <text x="273.6" y="446">200</text>
+        <text x="360.4" y="446">300</text>
+        <text x="447.2" y="446">400</text>
+        <text x="534" y="446">500</text>
+      </g>
+    </g>
+    <text x="317" y="467" text-anchor="middle" font-size="11" fill="#a2a6a5">Time (ms)</text>
+
+    <text x="575" y="209" font-size="13" font-weight="560" fill="#d2d5d3">Capture stats</text>
+    <path d="M575 223.5h113m-113 75h113m-113 73h113" stroke="#3b3e3f"/>
+    <g fill="#aeb1b0" font-size="12">
+      <text x="575" y="249">Idle voltage</text>
+      <text x="575" y="323">Minimum</text>
+      <text x="575" y="397">Voltage drop</text>
+    </g>
+    <g fill="#e6e6e1" font-family="monospace" font-size="21" letter-spacing="-.65">
+      <text x="575" y="278">3.30<tspan dx="4" font-size="12" fill="#aeb1b0">V</tspan></text>
+      <text x="575" y="352">3.18<tspan dx="4" font-size="12" fill="#aeb1b0">V</tspan></text>
+      <text x="575" y="426">120<tspan dx="4" font-size="12" fill="#aeb1b0">mV</tspan></text>
+    </g>
+
+    <circle cx="64" cy="504" r="3" fill="#a5aaa8"/>
+    <g font-size="11.5" fill="#aeb2b1">
+      <text x="75" y="508">USB DAQ</text>
+      <text x="688" y="508" text-anchor="end">20 kS/s · 10,000 samples</text>
+    </g>
+  </g>
+</svg>
