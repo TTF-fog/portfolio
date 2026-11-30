@@ -41,11 +41,16 @@ test('the hardware carousel exposes paging and lets an agent pause rotation', as
 })
 
 test('a loaded board model shows its rotation hint', () => {
-  const { container } = render(<BoardModel src="/models/uecg.glb" alt="uECG board" />)
-  expect(screen.getByText('Loading 3D model')).toBeTruthy()
-
+  const { container } = render(<BoardModel src="/models/uecg.glb" alt="uECG board" preview="/images/uecg-preview.png" />)
   fireEvent.load(container.querySelector('model-viewer')!)
   expect(screen.getByText('Drag to rotate')).toBeTruthy()
+})
+
+test('a failed board model keeps its preview and explains the failure', () => {
+  const { container } = render(<BoardModel src="/models/uecg.glb" alt="uECG board" preview="/images/uecg-preview.png" />)
+  fireEvent.error(container.querySelector('model-viewer')!)
+  expect(screen.getByText('3D preview unavailable. See the project for design files.')).toBeTruthy()
+  expect(container.querySelector('.model-preview-image')?.getAttribute('src')).toBe('/images/uecg-preview.png')
 })
 
 test('a project deep link opens its details and puts the trigger in the keyboard flow', async () => {

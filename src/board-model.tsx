@@ -1,6 +1,6 @@
 import { createElement, useEffect, useRef, useState } from 'react'
 
-export function BoardModel({ src, alt, orientation }: { src: string; alt: string; orientation?: string }) {
+export function BoardModel({ src, alt, preview, orientation }: { src: string; alt: string; preview: string; orientation?: string }) {
   const viewer = useRef<HTMLElement>(null)
   const [status, setStatus] = useState<'loading' | 'ready' | 'error'>('loading')
 
@@ -39,7 +39,7 @@ export function BoardModel({ src, alt, orientation }: { src: string; alt: string
         exposure: '1',
         loading: 'lazy',
       })}
-      {status === 'loading' && <span className="model-status">Loading 3D model</span>}
+      <img className="model-preview-image" src={preview} alt="" aria-hidden="true" />
       {status === 'error' && <span className="model-status">3D preview unavailable. See the project for design files.</span>}
       {status === 'ready' && <span className="model-hint" aria-hidden="true">Drag to rotate</span>}
     </div>

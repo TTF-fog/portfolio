@@ -150,7 +150,7 @@ button { color: inherit; font: inherit; }
   min-height: 232px;
   overflow: hidden;
   border-radius: 9px;
-  background: var(--wash);
+  background: #e8e8e8;
 }
 .board-preview model-viewer {
   display: block;
@@ -160,8 +160,23 @@ button { color: inherit; font: inherit; }
   filter: grayscale(.85);
   --poster-color: transparent;
 }
-.model-status { position: absolute; top: 50%; left: 16px; right: 16px; transform: translateY(-50%); text-align: center; font-size: 12px; line-height: 1.5; color: var(--muted); pointer-events: none; }
-.model-hint { position: absolute; bottom: 10px; left: 12px; font-size: 11px; color: var(--muted); pointer-events: none; }
+.model-preview-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(.85);
+  pointer-events: none;
+  transition: opacity 300ms ease;
+}
+.board-preview[data-status="ready"] .model-preview-image { opacity: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .model-preview-image { transition: none; }
+}
+.model-status, .model-hint { position: absolute; color: #343434; background: #e8e8e8; pointer-events: none; }
+.model-status { bottom: 0; left: 0; right: 0; padding: 8px; text-align: center; font-size: 12px; line-height: 1.5; }
+.model-hint { bottom: 10px; left: 12px; font-size: 11px; }
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
   .board-preview model-viewer { transition: transform 300ms ease; }
   .board-preview:hover model-viewer { transform: scale(1.035); }
@@ -272,7 +287,7 @@ button { color: inherit; font: inherit; }
 .archive-trigger[data-open] .plus-stem { visibility: hidden; }
 .archive-detail { display: grid; gap: 16px; padding: 16px 7px 24px; }
 .archive-detail p { max-width: 57ch; color: var(--muted); font-size: 15px; line-height: 1.65; }
-.archive-detail img { width: min(100%, 600px); height: auto; border-radius: 9px; filter: grayscale(1); }
+.archive-detail > img { width: min(100%, 600px); height: auto; border-radius: 9px; filter: grayscale(1); }
 .archive-detail .board-preview { width: min(100%, 600px); }
 .archive-detail model-viewer { height: 320px; }
 .repository-link { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; width: fit-content; font-size: 14px; text-decoration: underline; text-underline-offset: 4px; }

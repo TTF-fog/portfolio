@@ -14,7 +14,7 @@ type Project = {
   summary: string
   description: string
   cover?: { src: string; alt: string; width: number; height: number }
-  model?: { src: string; alt: string; orientation?: string }
+  model?: { src: string; alt: string; preview: string; orientation?: string }
   repository?: string
 }
 
@@ -29,7 +29,7 @@ export const projects: Project[] = [
     year: '2026',
     summary: 'A tiny four-layer board for wireless ECG capture.',
     description: 'An 18.92 x 18.60 mm four-layer board for wireless ECG capture and transmission, combining an nRF52840-based HJ-840 module, AD8232 analog front end, and LSM6DSR motion sensor.',
-    model: { src: `${modelDirectory}uecg.glb`, alt: '3D model of the uECG circuit board', orientation: '180deg 0deg 0deg' },
+    model: { src: `${modelDirectory}uecg.glb`, alt: '3D model of the uECG circuit board', preview: `${imageDirectory}uecg-preview.png`, orientation: '180deg 0deg 0deg' },
     repository: 'https://github.com/TTF-fog/uECG',
   },
   {
@@ -48,7 +48,7 @@ export const projects: Project[] = [
     year: '2026',
     summary: 'An RP2354A USB-C debug probe for SWD and UART.',
     description: 'An RP2354A-based debug probe with USB-C, SWD, UART, and an addressable LED. It runs a modified version of the Raspberry Pi debugprobe firmware.',
-    model: { src: `${modelDirectory}pico2probe.glb`, alt: '3D model of the Pico2Probe circuit board' },
+    model: { src: `${modelDirectory}pico2probe.glb`, alt: '3D model of the Pico2Probe circuit board', preview: `${imageDirectory}pico2probe-preview.png` },
     repository: 'https://github.com/TTF-fog/Pico2Probe',
   },
   {
