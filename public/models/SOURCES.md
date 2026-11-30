@@ -22,7 +22,7 @@ These binary glTF 2.0 files use source CAD geometry, not generic board stand-ins
   - Resolved U2's stale external SOT-89 path to the board's embedded `SOT-89-3.step`. No generic replacement body was created.
   - Downloaded the two stock models referenced by the source footprints, `JST_SH_SM03B-SRSS-TB_1x03-1MP_P1.00mm_Horizontal.step` and `LED_0603_1608Metric.step`, from [KiCad packages3D](https://gitlab.com/kicad/libraries/kicad-packages3D/-/tree/706ebf838bc436fbfd8ff19ad9da44e89574bc11), commit `706ebf838bc436fbfd8ff19ad9da44e89574bc11`.
 
-STEP tessellation uses `occt-import-js`, with 0.04 mm absolute linear deflection and 0.3 rad angular deflection. Three.js builds the source-derived PCB substrate/pads. glTF Transform writes GLB, deduplicates materials, joins compatible geometry, and removes unused data. The files need no compression extensions or external textures.
+STEP tessellation uses `occt-import-js`, with 0.04 mm absolute linear deflection and 0.3 rad angular deflection. For Pico2Probe, Three.js builds the source-derived PCB substrate/pads. glTF Transform writes GLB, deduplicates materials, joins compatible geometry, and removes unused data. The files need no compression extensions or external textures.
 
 ### Asset SHA-256
 
@@ -48,4 +48,4 @@ This installs pinned converter dependencies into `portfolio/.cache/tooling` and 
 
 To rebuild both assets, omit `--uecg-only`. With `--setup`, this also requires Git and curl, checks out the pinned Pico source under `portfolio/.cache`, and downloads the pinned stock models. Use `--inspect` to list the Pico board's embedded models and footprint assignments.
 
-The converter runs Khronos glTF Validator before writing each output and saves hashes, geometry metrics, and missing-model details for the rebuilt assets to `portfolio/.cache/board-models-report.json`. Both current assets pass with zero errors and zero warnings. Independent GLB checks confirmed finite geometry, unit normals, centered bounds, and a 1.8-unit maximum dimension after optimization. Both assets were loaded and visually inspected in model-viewer 4.4.0 at `30deg 55deg auto` after this replacement.
+The converter runs Khronos glTF Validator before writing each output and saves hashes, geometry metrics, and missing-model details for the rebuilt assets to `portfolio/.cache/board-models-report.json`. Both current assets pass with zero errors and zero warnings. Independent GLB checks confirmed finite geometry, unit normals, centered bounds, and a 1.8-unit maximum dimension after optimization. Both assets were loaded and visually inspected in model-viewer 4.4.0 at `30deg 55deg auto` after this replacement. The uECG underside was also inspected at `210deg 125deg auto`.
