@@ -1,0 +1,33 @@
+{
+  "sources": {
+    "Pico2Probe": {
+      "url": "https://github.com/TTF-fog/Pico2Probe.git",
+      "commit": "5079f532cf1baa01ba54ee2b5f71e987258afc54"
+    }
+  },
+  "dependencies": {
+    "@gltf-transform/core": "4.5.1",
+    "@gltf-transform/functions": "4.5.1",
+    "occt-import-js": "0.0.23",
+    "three": "0.181.2",
+    "gltf-validator": "2.0.0-dev.3.10"
+  },
+  "tessellation": {
+    "linearUnit": "millimeter",
+    "linearDeflectionType": "absolute_value",
+    "linearDeflection": 0.04,
+    "angularDeflection": 0.3
+  },
+  "extraModels": {
+    "JST_SH_SM03B-SRSS-TB_1x03-1MP_P1.00mm_Horizontal.step": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/706ebf838bc436fbfd8ff19ad9da44e89574bc11/Connector_JST.3dshapes/JST_SH_SM03B-SRSS-TB_1x03-1MP_P1.00mm_Horizontal.step",
+    "LED_0603_1608Metric.step": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/706ebf838bc436fbfd8ff19ad9da44e89574bc11/LED_SMD.3dshapes/LED_0603_1608Metric.step"
+  },
+  "embeddedModelAliases": {
+    "SOT-89-3_L4.3-W2.5-H1.6-LS4.1-P1.50.step": "SOT-89-3.step"
+  },
+  "uecg": {
+    "source": "scripts/source-models/uECG.step",
+    "sha256": "55a61a23e85cb24d9b1478ecd598f5f92ce5870296972d6c768480bd58d6546b"
+  },
+  "maxDimension": 1.8
+}
